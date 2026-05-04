@@ -1,4 +1,4 @@
-import Compliance from "../models/compliance.js";
+import Compliance from "../Models/compliance.js";
 
 // @desc    Create compliance
 // @route   POST /api/compliances
